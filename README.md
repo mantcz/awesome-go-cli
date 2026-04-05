@@ -24,6 +24,7 @@ A curated list of awesome Go tools, resources for writing quality CLIs and OSS p
 - [octosql - OctoSQL is a query tool that allows you to join, analyse and transform data from multiple databases and file formats using SQL](https://github.com/cube2222/octosql)
 - [syft - CLI tool and library for generating a Software Bill of Materials from container images and filesystems](https://github.com/anchore/syft)
 - [wolfi - A CLI used to work with the Wolfi OSS project](https://github.com/wolfi-dev/wolfictl)
+- [gitty - Single-binary Go CLI that replaces `git add + commit + push` with one command: `gitty up`](https://github.com/Omibranch/gitty)
 - [wuzz - Interactive cli tool for HTTP inspection](https://github.com/asciimoo/wuzz)
 
 **[⬆ back to top](#contents)**
